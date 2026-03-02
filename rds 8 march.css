@@ -1,0 +1,165 @@
+body {
+zoom: 0.8;
+}
+
+.bodybg {
+background-image: url(https://i1.beon.fun/75/62/6275/35/1679335/fon-dlya-rds.png);
+background-repeat: no-repeat;
+background-size: cover;
+background-attachment: fixed;
+background-position: center;
+color: #000;
+}
+
+nav.navbar {
+margin-right: 30px !important;
+color: #fff;
+margin-left: 30px !important;
+color: rgba(225, 225, 225, 0.6) !important;
+background-attachment: fixed;
+background-color: rgba(20, 20, 20, 0.9) !important;
+border: 1px solid rgba(127, 127, 127, 0.3) !important;
+a {
+color: #8a8a8a!important;
+}
+a:hover {
+text-decoration: none !important;
+color: #3e3b3b!important;
+}
+}
+
+.crumbs {
+color: rgba(225, 225, 225, 0.6) !important;
+margin-right: 50px !important;
+margin-left: 50px !important;
+background-attachment: fixed;
+background-color: rgba(20, 20, 20, 0.9) !important;
+border: 1px solid rgba(127, 127, 127, 0.3) !important;
+a {
+color: #aca9a9!important;
+}
+a:hover {
+text-decoration: none !important;
+color: #3e3b3b!important;
+}
+}
+
+.textareabg {
+img {
+filter: grayscale(1);
+-webkit-filter: grayscale(1);
+}
+img:hover {
+filter: none;
+-webkit-filter: grayscale(0);
+}
+color: rgba(225, 225, 225, 0.6) !important;
+background-attachment: fixed;
+margin-right: 40px !important;
+margin-left: 40px !important;
+margin-top: 40px !important;
+margin-bottom: 40px !important;
+background-color: rgba(20, 20, 20, 0.9) !important;
+border: 1px solid rgba(127, 127, 127, 0.3) !important;
+a {
+color: #aca9a9!important;
+}
+a:hover {
+text-decoration: none !important;
+color: #3e3b3b!important;
+}	
+}
+
+.datebg {
+color: rgba(225, 225, 225, 0.6) !important;
+background-attachment: fixed;
+margin-right: 50px !important;
+margin-left: 50px !important;
+background-color: rgba(20, 20, 20, 0.9) !important;
+border: 1px solid rgba(127, 127, 127, 0.3) !important;
+a {
+color: #aca9a9!important;
+}
+a:hover {
+text-decoration: none !important;
+color: #3e3b3b!important;
+}	
+}
+
+.post-content {
+color: rgba(225, 225, 225, 0.6) !important;
+img {
+filter: grayscale(1);
+-webkit-filter: grayscale(1);
+}
+img:hover {
+filter: none;
+-webkit-filter: grayscale(0);
+}
+background-attachment: fixed;
+margin-right: 20px !important;
+margin-left: 20px !important;
+background-color: rgba(20, 20, 20, 0.9) !important;
+a {
+color: #aca9a9!important;
+}
+a:hover {
+text-decoration: none !important;
+color: #3e3b3b!important;
+}	
+}
+
+.comment-content {
+color: rgba(225, 225, 225, 0.6) !important;
+img {
+filter: grayscale(1);
+-webkit-filter: grayscale(1);
+}
+img:hover {
+filter: none;
+-webkit-filter: grayscale(0);
+}
+background-attachment: fixed;
+margin-right: 20px !important;
+margin-left: 20px !important;
+background-color: rgba(20, 20, 20, 0.9) !important;
+a {
+color: #aca9a9!important;
+}
+a:hover {
+text-decoration: none !important;
+color: #3e3b3b!important;
+}	
+}
+
+/* боковое меню */
+
+.left-menu > div > h3 {
+background-attachment: fixed;
+background-color: rgba(20, 20, 20, 0.9) !important;
+border-bottom: 1px solid rgba(127, 127, 127, 0.3);
+color: rgba(225, 225, 225, 0.6) !important;
+a {
+color: #3e3b3b!important;
+}
+a:hover {
+text-decoration: none !important;
+color: #3e3b3b!important;
+}
+}
+
+.left-menu {
+background-attachment: fixed;
+color: #fff;
+margin-left: 20px;
+margin-right: 20px;
+border: 1px solid rgba(127, 127, 127, 0.3) !important;
+a {
+text-decoration: none !important;
+color: #3e3b3b!important;
+}
+a:hover {
+text-decoration: none !important;
+color: #8a8a8a!important;
+}
+}
